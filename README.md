@@ -1,3 +1,4 @@
+## live demo https://digital-clock-jet-six.vercel.app/
 Digital Clock (HTML, CSS, JavaScript)
 
 This is a simple digital clock project built to practice working with real-time data in JavaScript and to improve my front-end development skills. The clock displays the current time in a 12-hour format with an AM/PM indicator and also shows the current date. The UI has a minimal neon-themed design.
